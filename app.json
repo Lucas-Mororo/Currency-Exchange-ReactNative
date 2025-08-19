@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "conversor-app",
-    "slug": "conversor-app",
+    "slug": "currency-exchange",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -13,7 +13,12 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "versionCode": 1,
+      "supportsTablet": true,
+      "bundleIdentifier": "com.lucasmororo.currencyexchange",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -24,6 +29,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "97a847ba-5fb8-4627-b060-99e729a50656"
+      }
+    },
+    "owner": "lucas_martins_m"
   }
 }
